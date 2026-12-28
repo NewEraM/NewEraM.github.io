@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { useState } from 'react';
 
@@ -9,52 +9,52 @@ const skills: SkillGroup[] = [
   {
     title: 'Linguagens & fundamentos',
     number: '01',
-    note: 'Linguagens e tecnologias utilizadas na construÃ§Ã£o de interfaces, regras de negÃ³cio e aplicaÃ§Ãµes.',
+    note: 'Linguagens e tecnologias utilizadas na construção de interfaces, regras de negócio e aplicações.',
     items: [
-      { name: 'Python', logo: 'https://cdn.simpleicons.org/python/3776AB' },
-      { name: 'JavaScript', logo: 'https://cdn.simpleicons.org/javascript/F7DF1E' },
-      { name: 'TypeScript', logo: 'https://cdn.simpleicons.org/typescript/3178C6' },
-      { name: 'HTML5', logo: 'https://cdn.simpleicons.org/html5/E34F26' },
-      { name: 'CSS3', logo: 'https://cdn.simpleicons.org/css3/1572B6' },
-      { name: 'C#', logo: 'https://cdn.simpleicons.org/csharp/512BD4', learning: true },
+      { name: 'Python', logo: '/tech-logos/python.svg' },
+      { name: 'JavaScript', logo: '/tech-logos/javascript.svg' },
+      { name: 'TypeScript', logo: '/tech-logos/typescript.svg' },
+      { name: 'HTML5', logo: '/tech-logos/html5.svg' },
+      { name: 'CSS3', logo: '/tech-logos/css3.svg' },
+      { name: 'C#', logo: '/tech-logos/csharp.svg', learning: true },
     ],
   },
   {
     title: 'Frontend & interfaces',
     number: '02',
-    note: 'Desenvolvimento de interfaces responsivas, componentes e experiÃªncias web.',
+    note: 'Desenvolvimento de interfaces responsivas, componentes e experiências web.',
     items: [
-      { name: 'React', logo: 'https://cdn.simpleicons.org/react/61DAFB' },
-      { name: 'Next.js', logo: 'https://cdn.simpleicons.org/nextdotjs/FFFFFF' },
-      { name: 'Vite', logo: 'https://cdn.simpleicons.org/vite/646CFF' },
+      { name: 'React', logo: '/tech-logos/react.svg' },
+      { name: 'Next.js', logo: '/tech-logos/nextjs.svg' },
+      { name: 'Vite', logo: '/tech-logos/vite.svg' },
     ],
   },
   {
     title: 'Backend & APIs',
     number: '03',
-    note: 'ServiÃ§os, regras de negÃ³cio, autenticaÃ§Ã£o, autorizaÃ§Ã£o e integraÃ§Ã£o entre sistemas.',
+    note: 'Serviços, regras de negócio, autenticação, autorização e integração entre sistemas.',
     items: [
-      { name: 'FastAPI', logo: 'https://cdn.simpleicons.org/fastapi/009688' },
-      { name: 'SQLAlchemy', logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg' },
-      { name: 'Alembic', logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg' },
-      { name: 'JWT', logo: 'https://cdn.simpleicons.org/jsonwebtokens/FFFFFF' },
-      { name: 'Stripe', logo: 'https://cdn.simpleicons.org/stripe/635BFF' },
+      { name: 'FastAPI', logo: '/tech-logos/fastapi.svg' },
+      { name: 'SQLAlchemy', logo: '/tech-logos/sqlalchemy.svg' },
+      { name: 'Alembic', logo: '/tech-logos/alembic.svg' },
+      { name: 'JWT', logo: '/tech-logos/jwt.svg' },
+      { name: 'Stripe', logo: '/tech-logos/stripe.svg' },
     ],
   },
   {
     title: 'Dados, infraestrutura & qualidade',
     number: '04',
-    note: 'PersistÃªncia de dados, ambientes reproduzÃ­veis, mensageria e testes automatizados.',
+    note: 'Persistência de dados, ambientes reproduzíveis, mensageria e testes automatizados.',
     items: [
-      { name: 'PostgreSQL', logo: 'https://cdn.simpleicons.org/postgresql/4169E1' },
-      { name: 'SQLite', logo: 'https://cdn.simpleicons.org/sqlite/003B57' },
-      { name: 'Redis', logo: 'https://cdn.simpleicons.org/redis/DC382D' },
-      { name: 'Docker', logo: 'https://cdn.simpleicons.org/docker/2496ED' },
-      { name: 'Podman', logo: 'https://cdn.simpleicons.org/podman/892CA0' },
-      { name: 'Apache Kafka', logo: 'https://cdn.simpleicons.org/apachekafka/FFFFFF' },
-      { name: 'Pytest', logo: 'https://cdn.simpleicons.org/pytest/0A9EDC' },
-      { name: 'Git', logo: 'https://cdn.simpleicons.org/git/F05032' },
-      { name: 'GitHub', logo: 'https://cdn.simpleicons.org/github/FFFFFF' },
+      { name: 'PostgreSQL', logo: '/tech-logos/postgresql.svg' },
+      { name: 'SQLite', logo: '/tech-logos/sqlite.svg' },
+      { name: 'Redis', logo: '/tech-logos/redis.svg' },
+      { name: 'Docker', logo: '/tech-logos/docker.svg' },
+      { name: 'Podman', logo: '/tech-logos/podman.svg' },
+      { name: 'Apache Kafka', logo: '/tech-logos/apache-kafka.svg' },
+      { name: 'Pytest', logo: '/tech-logos/pytest.svg' },
+      { name: 'Git', logo: '/tech-logos/git.svg' },
+      { name: 'GitHub', logo: '/tech-logos/github.svg' },
     ],
   },
 ];
@@ -64,16 +64,16 @@ const additionalProjects = [
     number: '03',
     title: 'API To-Do List',
     description:
-      'API REST para gerenciamento de tarefas, com operaÃ§Ãµes CRUD, paginaÃ§Ã£o, validaÃ§Ã£o, prevenÃ§Ã£o de duplicidade, autenticaÃ§Ã£o HTTP Basic e persistÃªncia em SQLite.',
+      'API REST para gerenciamento de tarefas, com operações CRUD, paginação, validação, prevenção de duplicidade, autenticação HTTP Basic e persistência em SQLite.',
     tags: ['Python', 'FastAPI', 'SQLite', 'HTTP Basic'],
     href: 'https://github.com/NewEraM/API_To-Do-List',
-    link: 'Explorar repositÃ³rio',
+    link: 'Explorar repositório',
   },
   {
     number: '04',
-    title: 'Interfaces e aplicaÃ§Ãµes web',
+    title: 'Interfaces e aplicações web',
     description:
-      'Projetos prÃ¡ticos com interfaces React e JavaScript, filtros de produtos, componentes reutilizÃ¡veis, formulÃ¡rios, validaÃ§Ãµes e atualizaÃ§Ã£o dinÃ¢mica da interface.',
+      'Projetos práticos com interfaces React e JavaScript, filtros de produtos, componentes reutilizáveis, formulários, validações e atualização dinâmica da interface.',
     tags: ['React', 'JavaScript', 'Vite', 'HTML', 'CSS'],
     href: 'https://github.com/NewEraM?tab=repositories',
     link: 'Ver projetos no GitHub',
@@ -116,7 +116,7 @@ export default function Portfolio() {
 
       <header className="site-header">
         <div className="header-inner shell">
-          <a className="wordmark" href="#inicio" onClick={closeMenu} aria-label="Guilherme Muniz, inÃ­cio">
+          <a className="wordmark" href="#inicio" onClick={closeMenu} aria-label="Guilherme Muniz, início">
             Guilherme Muniz<span>.</span>
           </a>
           <button
@@ -129,7 +129,7 @@ export default function Portfolio() {
             <span />
             <span />
           </button>
-          <nav className={`main-nav ${menuOpen ? 'is-open' : ''}`} aria-label="NavegaÃ§Ã£o principal">
+          <nav className={`main-nav ${menuOpen ? 'is-open' : ''}`} aria-label="Navegação principal">
             <a href="#sobre" onClick={closeMenu}>Sobre</a>
             <a href="#habilidades" onClick={closeMenu}>Tecnologias</a>
             <a href="#projetos" onClick={closeMenu}>Projetos</a>
@@ -140,14 +140,14 @@ export default function Portfolio() {
 
       <section className="hero shell" id="inicio">
         <div className="hero-copy">
-          <div className="eyebrow"><span className="status-dot" /> DESENVOLVIMENTO DE SOFTWARE Â· FULL STACK</div>
+          <div className="eyebrow"><span className="status-dot" /> DESENVOLVIMENTO DE SOFTWARE · FULL STACK</div>
           <h1>Transformo ideias em <span>software</span> que resolve problemas reais.</h1>
           <p className="hero-lead">
-            Sou Guilherme Muniz, desenvolvedor Full Stack. Construo interfaces web e aplicaÃ§Ãµes, conectando
-            experiÃªncia do usuÃ¡rio, APIs e dados com atenÃ§Ã£o Ã  organizaÃ§Ã£o, seguranÃ§a e confiabilidade.
+            Sou Guilherme Muniz, desenvolvedor Full Stack. Construo interfaces web e aplicações, conectando
+            experiência do usuário, APIs e dados com atenção à organização, segurança e confiabilidade.
           </p>
           <div className="hero-actions">
-            <a className="button button-primary" href="#projetos">ConheÃ§a meu trabalho <ArrowUpRight /></a>
+            <a className="button button-primary" href="#projetos">Conheça meu trabalho <ArrowUpRight /></a>
             <a className="button button-quiet" href="mailto:muniz_157@outlook.com">Entre em contato</a>
           </div>
           <div className="hero-socials" aria-label="Links profissionais">
@@ -162,8 +162,8 @@ export default function Portfolio() {
             <div className="portrait-topline"><span>Guilherme Muniz / PORTFOLIO</span><span>2026</span></div>
             <img src="/images/guilherme-muniz.webp" alt="Retrato profissional de Guilherme Muniz" className="portrait" />
             <div className="portrait-caption">
-              <div><span className="caption-label">FOCO ATUAL</span><strong>Full Stack Â· Software</strong></div>
-              <span className="portrait-index">01 â€” 04</span>
+              <div><span className="caption-label">FOCO ATUAL</span><strong>Full Stack · Software</strong></div>
+              <span className="portrait-index">01 — 04</span>
             </div>
           </div>
           <div className="orbit orbit-a" aria-hidden="true" />
@@ -185,23 +185,23 @@ export default function Portfolio() {
       <section className="section shell" id="sobre">
         <div className="section-heading">
           <span className="section-index">01 / SOBRE MIM</span>
-          <h2>Curiosidade tÃ©cnica.<br /><span>Entrega prÃ¡tica.</span></h2>
+          <h2>Curiosidade técnica.<br /><span>Entrega prática.</span></h2>
         </div>
         <div className="about-content">
           <p className="about-main">
-            Gosto de entender o problema antes de escrever a soluÃ§Ã£o. Minha atuaÃ§Ã£o Ã© Full Stack: trabalho na
-            construÃ§Ã£o de interfaces e aplicaÃ§Ãµes web, assim como na implementaÃ§Ã£o de APIs, autenticaÃ§Ã£o,
-            autorizaÃ§Ã£o, persistÃªncia de dados e integraÃ§Ã£o entre componentes.
+            Gosto de entender o problema antes de escrever a solução. Minha atuação é Full Stack: trabalho na
+            construção de interfaces e aplicações web, assim como na implementação de APIs, autenticação,
+            autorização, persistência de dados e integração entre componentes.
           </p>
           <div className="about-detail">
             <p>
-              Venho desenvolvendo projetos que conectam experiÃªncia de uso, lÃ³gica de negÃ³cio, banco de dados e
-              interfaces web. No LabControl, por exemplo, trabalho em uma plataforma de gestÃ£o de laboratÃ³rios
-              com frontend web, API, estrutura multi-instituiÃ§Ã£o, seguranÃ§a de acesso e controle de permissÃµes.
+              Venho desenvolvendo projetos que conectam experiência de uso, lógica de negócio, banco de dados e
+              interfaces web. No LabControl, por exemplo, trabalho em uma plataforma de gestão de laboratórios
+              com frontend web, API, estrutura multi-instituição, segurança de acesso e controle de permissões.
             </p>
             <p>
-              TambÃ©m participei do desenvolvimento de um e-commerce real, com contribuiÃ§Ã£o especÃ­fica no backend
-              e na integraÃ§Ã£o do fluxo de pagamentos com Stripe. Estou aprofundando continuamente meus
+              Também participei do desenvolvimento de um e-commerce real, com contribuição específica no backend
+              e na integração do fluxo de pagamentos com Stripe. Estou aprofundando continuamente meus
               conhecimentos em engenharia de software, React, Next.js, TypeScript e C#.
             </p>
             <div className="about-footnote"><span>ATITUDE</span> Aprender, construir, testar e melhorar.</div>
@@ -214,7 +214,7 @@ export default function Portfolio() {
           <div className="section-heading section-heading-wide">
             <span className="section-index">02 / TECNOLOGIAS</span>
             <h2>Ferramentas para<br /><span>construir bem.</span></h2>
-            <p className="heading-aside">Linguagens, bibliotecas e ferramentas aplicadas nos meus projetos, alÃ©m das tecnologias que estou aprofundando.</p>
+            <p className="heading-aside">Linguagens, bibliotecas e ferramentas aplicadas nos meus projetos, além das tecnologias que estou aprofundando.</p>
           </div>
           <div className="skill-grid">
             {skills.map((group) => (
@@ -224,7 +224,7 @@ export default function Portfolio() {
                 <p>{group.note}</p>
                 <div className="tech-logo-grid">
                   {group.items.map((item) => (
-                    <div className={`tech-logo-item${item.learning ? ' tech-learning' : ''}`} key={item.name} title={item.learning ? `${item.name} â€” em aprendizado` : item.name}>
+                    <div className={`tech-logo-item${item.learning ? ' tech-learning' : ''}`} key={item.name} title={item.learning ? `${item.name} — em aprendizado` : item.name}>
                       <span className="tech-logo-frame"><span className="tech-logo-fallback">{item.name.slice(0, 2).toUpperCase()}</span><img src={item.logo} alt="" loading="lazy" onError={(event) => { event.currentTarget.style.display = 'none'; }} /></span>
                       <span className="tech-logo-name">{item.name}</span>
                       {item.learning && <span className="tech-learning-label">EM APRENDIZADO</span>}
@@ -242,27 +242,27 @@ export default function Portfolio() {
         <div className="section-heading section-heading-wide">
           <span className="section-index">03 / PROJETOS EM DESTAQUE</span>
           <h2>Trabalho real.<br /><span>Problemas reais.</span></h2>
-          <p className="heading-aside">Uma seleÃ§Ã£o de projetos que demonstra minha atuaÃ§Ã£o Full Stack, da construÃ§Ã£o de interfaces Ã  integraÃ§Ã£o de serviÃ§os e dados.</p>
+          <p className="heading-aside">Uma seleção de projetos que demonstra minha atuação Full Stack, da construção de interfaces à integração de serviços e dados.</p>
         </div>
 
         <article className="featured-project labcontrol-project">
           <div className="project-info">
-            <div className="project-meta"><span>01 â€” PROJETO PRINCIPAL</span><span className="project-pill">EM DESENVOLVIMENTO</span></div>
+            <div className="project-meta"><span>01 — PROJETO PRINCIPAL</span><span className="project-pill">EM DESENVOLVIMENTO</span></div>
             <h3>Lab<span>Control</span></h3>
             <p className="project-summary">
-              Plataforma de gestÃ£o para laboratÃ³rios, projetada para organizar instituiÃ§Ãµes, laboratÃ³rios,
-              usuÃ¡rios e permissÃµes em uma arquitetura preparada para crescer.
+              Plataforma de gestão para laboratórios, projetada para organizar instituições, laboratórios,
+              usuários e permissões em uma arquitetura preparada para crescer.
             </p>
             <div className="project-highlights">
-              <div><strong>AutenticaÃ§Ã£o</strong><span>JWT + Argon2id</span></div>
-              <div><strong>AutorizaÃ§Ã£o</strong><span>RBAC + permissÃµes</span></div>
-              <div><strong>PersistÃªncia</strong><span>PostgreSQL + SQLAlchemy</span></div>
-              <div><strong>AplicaÃ§Ã£o</strong><span>Frontend + API</span></div>
+              <div><strong>Autenticação</strong><span>JWT + Argon2id</span></div>
+              <div><strong>Autorização</strong><span>RBAC + permissões</span></div>
+              <div><strong>Persistência</strong><span>PostgreSQL + SQLAlchemy</span></div>
+              <div><strong>Aplicação</strong><span>Frontend + API</span></div>
             </div>
             <div className="project-tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span><span>Pytest</span></div>
-            <a className="text-link" href="https://github.com/NewEraM/sistema-laboratorios" target="_blank" rel="noreferrer">Ver repositÃ³rio no GitHub <ArrowUpRight /></a>
+            <a className="text-link" href="https://github.com/NewEraM/sistema-laboratorios" target="_blank" rel="noreferrer">Ver repositório no GitHub <ArrowUpRight /></a>
           </div>
-          <div className="lab-visual" aria-label="RepresentaÃ§Ã£o visual da arquitetura do LabControl">
+          <div className="lab-visual" aria-label="Representação visual da arquitetura do LabControl">
             <div className="terminal-window">
               <div className="terminal-bar"><span /><span /><span /><small>labcontrol / security.py</small></div>
               <div className="terminal-code">
@@ -275,14 +275,14 @@ export default function Portfolio() {
                 <div><b>07</b>      membership, permission</div>
                 <div><b>08</b>    )</div>
                 <div className="terminal-gap"><b>09</b> <span className="code-comment"># validated with automated tests</span></div>
-                <div><b>10</b> <span className="code-green">âœ“ authorized / denied / inactive</span></div>
+                <div><b>10</b> <span className="code-green">✓ authorized / denied / inactive</span></div>
               </div>
               <div className="terminal-footer"><span>PYTHON</span><span>UTF-8</span><span>SECURE BY DESIGN</span></div>
             </div>
             <div className="lab-stats">
-              <div><strong>50</strong><span>permissÃµes cadastradas</span></div>
-              <div><strong>05</strong><span>papÃ©is-base de sistema</span></div>
-              <div><strong>03</strong><span>cenÃ¡rios de autorizaÃ§Ã£o validados</span></div>
+              <div><strong>50</strong><span>permissões cadastradas</span></div>
+              <div><strong>05</strong><span>papéis-base de sistema</span></div>
+              <div><strong>03</strong><span>cenários de autorização validados</span></div>
             </div>
           </div>
         </article>
@@ -298,7 +298,7 @@ export default function Portfolio() {
             >
               <img
                 src="/images/ryderszone-site.webp"
-                alt="Captura da pÃ¡gina inicial da Ryderszone, mostrando a campanha ANTI-BUREAUCRACY // 001 e os bonÃ©s da coleÃ§Ã£o."
+                alt="Captura da página inicial da Ryderszone, mostrando a campanha ANTI-BUREAUCRACY // 001 e os bonés da coleção."
                 className="ryders-site-screenshot"
                 loading="lazy"
               />
@@ -310,24 +310,24 @@ export default function Portfolio() {
             <div className="integration-chip"><span className="integration-dot" /> STRIPE CHECKOUT FLOW</div>
           </div>
           <div className="project-info">
-            <div className="project-meta"><span>02 â€” COLABORAÃ‡ÃƒO</span><span className="project-pill project-pill-light">E-COMMERCE</span></div>
+            <div className="project-meta"><span>02 — COLABORAÇÃO</span><span className="project-pill project-pill-light">E-COMMERCE</span></div>
             <h3>Ryderszone <span>Streetwear</span></h3>
             <p className="project-summary">
-              ParticipaÃ§Ã£o no desenvolvimento backend de uma loja online de streetwear. Minha contribuiÃ§Ã£o
-              foi voltada Ã  integraÃ§Ã£o do fluxo de pagamentos com Stripe e Ã s etapas de retorno do checkout.
+              Participação no desenvolvimento backend de uma loja online de streetwear. Minha contribuição
+              foi voltada à integração do fluxo de pagamentos com Stripe e às etapas de retorno do checkout.
             </p>
             <div className="project-highlights">
-              <div><strong>AtuaÃ§Ã£o</strong><span>Desenvolvimento backend</span></div>
-              <div><strong>IntegraÃ§Ã£o</strong><span>Stripe Checkout</span></div>
+              <div><strong>Atuação</strong><span>Desenvolvimento backend</span></div>
+              <div><strong>Integração</strong><span>Stripe Checkout</span></div>
               <div><strong>Fluxo</strong><span>Sucesso e cancelamento</span></div>
             </div>
-            <div className="project-tags"><span>Backend</span><span>Stripe</span><span>E-commerce</span><span>IntegraÃ§Ã£o de pagamentos</span></div>
+            <div className="project-tags"><span>Backend</span><span>Stripe</span><span>E-commerce</span><span>Integração de pagamentos</span></div>
             <a className="text-link" href="https://ryderszone.com/" target="_blank" rel="noreferrer">Visitar loja oficial <ArrowUpRight /></a>
-            <p className="contribution-note">ContribuiÃ§Ã£o individual: backend. O projeto completo foi desenvolvido em colaboraÃ§Ã£o.</p>
+            <p className="contribution-note">Contribuição individual: backend. O projeto completo foi desenvolvido em colaboração.</p>
           </div>
         </article>
 
-        <div className="more-projects-heading"><span>OUTROS PROJETOS PRÃTICOS</span><i /></div>
+        <div className="more-projects-heading"><span>OUTROS PROJETOS PRÁTICOS</span><i /></div>
         <div className="more-projects-grid">
           {additionalProjects.map((project) => (
             <article className="mini-project" key={project.number}>
@@ -352,13 +352,13 @@ export default function Portfolio() {
               <a href="https://github.com/NewEraM" target="_blank" rel="noreferrer"><GithubIcon /> GitHub</a>
               <a href="https://www.linkedin.com/in/guilherme-muniz-dev/" target="_blank" rel="noreferrer"><LinkedInIcon /> LinkedIn</a>
             </div>
-            <a href="#inicio" className="back-top">VOLTAR AO TOPO â†‘</a>
+            <a href="#inicio" className="back-top">VOLTAR AO TOPO ↑</a>
           </div>
         </div>
       </section>
 
       <footer className="site-footer">
-        <div className="shell footer-inner"><span>Â© 2026 GUILHERME MUNIZ</span><span>DESENVOLVIDO COM NEXT.JS Â· REACT Â· TYPESCRIPT</span><span>BRASIL</span></div>
+        <div className="shell footer-inner"><span>© 2026 GUILHERME MUNIZ</span><span>DESENVOLVIDO COM NEXT.JS · REACT · TYPESCRIPT</span><span>BRASIL</span></div>
       </footer>
     </main>
   );
