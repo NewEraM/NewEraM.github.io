@@ -106,8 +106,34 @@ main { position: relative; overflow: clip; isolation: isolate; }
 
 .tech-logo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px 7px; margin-top: 20px; }
 .tech-logo-item { min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
-.tech-logo-frame { width: 42px; height: 42px; position: relative; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.09); border-radius: 9px; background: rgba(255,255,255,.035); }
-.tech-logo-frame img { position: relative; z-index: 1; display: block; width: 25px; height: 25px; object-fit: contain; }
+.tech-logo-frame {
+  width: 52px;
+  height: 52px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 11px;
+  background: rgba(255,255,255,.035);
+  transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+.tech-logo-frame img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  transition: transform .2s ease;
+}
+.tech-logo-frame:hover {
+  border-color: var(--accent);
+  background: rgba(255,117,70,.07);
+  transform: translateY(-2px);
+}
+.tech-logo-frame:hover img {
+  transform: scale(1.08);
+}
 .tech-logo-fallback { position: absolute; inset: 0; display: grid; place-items: center; color: var(--accent); font-family: 'DM Mono', monospace; font-size: .65rem; font-weight: 500; }
 .tech-logo-name { color: #c4c8c7; font-size: .62rem; font-weight: 700; line-height: 1.35; overflow-wrap: anywhere; }
 .tech-learning .tech-logo-frame { border-color: rgba(255,117,70,.35); }
